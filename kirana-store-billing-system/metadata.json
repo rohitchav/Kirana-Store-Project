@@ -1,0 +1,5 @@
+{
+  "name": "Kirana Store Billing System",
+  "description": "A frontend application for a Kirana (local grocery) Store Billing System. This app allows users to select products, add them to a cart, adjust quantities, and generate a final bill. Product data is mocked as this is a frontend-only implementation.",
+  "requestFramePermissions": []
+}
